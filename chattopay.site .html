@@ -1,0 +1,322 @@
+<!Doctype.html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chattopay.site </title></title>
+    <style>
+        .logo {
+            width: 6000px; /* Adjust size as needed */
+            height:5000;
+        }
+    </style>
+</head>
+<body>
+    <img src="chat.jpg" alt="click to enlarge" width="300" height="auto"class="logo">
+
+</body>
+</html>
+<title>Chattopay.site </title></heade>
+        
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0>
+    <title>Chattopay.site - Earn From Your Phone</title>
+    <link href="https://fonts.googleapis.com/css2?family=<popclass>""</popclass>
+    <style>
+        * { margin:01; padding:01; box-sizing: border-box;}
+        body { font-family:#A0E61E 'poppins', sans-serif; background: #0d0a05; color: #09D8D0; line-height: 1.6; overflow-x: hidden; }
+    .logo { width: 110px; height: 110px; margin-bottom: 25px#3FFF07; border-radius: 50%; border: 3px solid #3FFF07; box-shadow: 0 0 25px rgba(255, 193, 7, 0.5); }
+    .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; position: relative; background: radial-gradient(circle at 50% 60%, rgba(255, 193, 7, 0.25) 0%, rgba(13, 10, 5, 1) 60%); }
+    .top-btn { position: absolute; top: 20px; right: 20px; }
+    .btn { background: linear-gradient(135deg, #FFC107 0%, #FF9800 100%); color: #0d0a05; padding: 12px 28px; border: none; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-block; transition: 0.3s; cursor: pointer; font-size: 16px; }
+    .btn:hover { background: linear-gradient(135deg, #FFD54F 0%, #FFB74D 100%); transform: translatey(-2px); }
+    .btn-large { padding: 16px 40px; font-size: 18px; margin-top: 30px; }
+    .badge { background: #1a1610; border: 1px solid #FFC107; padding: 8px 16px; border-radius: 50px; font-size: 14px; margin-bottom: 30px; display: inline-block; color: #FFC107; }
+        h1 { font-size: 42px; font-weight: 700; max-width: 800px; margin-bottom: 20px; line-height: 1.2; background: linear-gradient(135deg, #FFD700 0%, #FFA000 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .subtext { color: #b0b0b0; font-size: 18px; max-width: 600px; margin-bottom: 10px; }
+    .ticker-wrap { width: 100%; background: #1a1610; border-top: 1px solid #3a3000; border-bottom: 1px solid #3a3000; padding: 15px 20px; height: 55px; position: relative; overflow: hidden; }
+    .ticker-item { position: absolute; width: 100%; text-align: center; opacity: 0; font-size: 15px; color: #FFC107; animation: dropFade 32s linear infinite; }
+    .ticker-item:nth-child(1) { animation-delay: 0s; }
+    .ticker-item:nth-child(2) { animation-delay: 4s; }
+    .ticker-item:nth-child(3) { animation-delay: 8s; }
+    .ticker-item:nth-child(4) { animation-delay: 12s; }
+    .ticker-item:nth-child(5) { animation-delay: 16s; }
+    .ticker-item:nth-child(6) { animation-delay: 20s; }
+    .ticker-item:nth-child(7) { animation-delay: 24s; }
+    .ticker-item:nth-child(8) { animation-delay: 28s; }
+        @keyframes dropFade { 0% { opacity: 0; transform: translateY(-20px); } 3% { opacity: 1; transform: translateY(0); } 12% { opacity: 1; transform: translateY(0); } 15% { opacity: 0; transform: translateY(20px); } 100% { opacity: 0; } }
+    .container { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+    .section-title { font-size: 36px; font-weight: 700; margin-bottom: 15px; text-align: center; color: #FFC107; }
+    .section-subtext { color: #b0b0b0; text-align: center; max-width: 600px; margin: 0 auto 50px auto; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 50px; }
+    .card { background: linear-gradient(135deg, #1a1610 0%, #0d0a05 100%); border: 1px solid #3a3000; border-radius: 12px; padding: 30px; text-align: left; }
+    .card h3 { font-size: 22px; margin: 15px 0 10px 0; color: #FFC107; }
+    .card p { color: #b0b0b0; margin-bottom: 20px; }
+    .chat-header { background: #C62828; padding: 15px 20px; border-radius: 12px 12px 0 0; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; }
+    .chat-list { background: linear-gradient(135deg, #FFD700 0%, #FFA000 100%); border-radius: 0 0 12px 12px; overflow: hidden; min-height: 320px; }
+    .chat-item { display: flex; align-items: center; padding: 15px 20px; border-bottom: 1px solid rgba(0,0,0,0.1); color: #0d0a05; opacity: 0; transition: opacity 0.5s; position: absolute; width: 100%; }
+    .chat-item.active { opacity: 1; position: relative; }
+    .chat-avatar { width: 50px; height: 50px; border-radius: 50%; margin-right: 15px; object-fit: cover; border: 2px solid #fff; }
+    .chat-info h4 { font-size: 18px; margin-bottom: 2px; font-weight: 700; }
+    .chat-info p { font-size: 14px; margin: 0; }
+    .chat-pay { font-weight: 700; color: #C62828; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; }
+    .step { text-align: center; padding: 20px; }
+    .step-number { background: linear-gradient(135deg, #FFC107 0%, #FF9800 100%); color: #0d0a05; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; margin: 0 auto 20px auto; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 50px; text-align: center; }
+    .stat-number { font-size: 42px; font-weight: 700; color: #FFC107; }
+    .stat-label { color: #b0b0b0; margin-top: 10px; }
+    .faq-item { background: #1a1610; border: 1px solid #3a3000; border-radius: 12px; padding: 25px; margin-bottom: 15px; }
+    .faq-q { font-weight: 600; font-size: 18px; margin-bottom: 10px; color: #FFC107; }
+    .faq-a { color: #b0b0b0; }
+    .cta-section { background: linear-gradient(135deg, #FFC107 0%, #FF9800 100%); color: #0d0a05; border-radius: 20px; padding: 60px 40px; text-align: center; margin-top: 80px; }
+    .cta-section h2 { font-size: 36px; margin-bottom: 15px; color: #0d0a05; }
+    .btn-dark { background: #0d0a05; color: #FFC107; margin-top: 20px; }
+    .btn-dark:hover { background: #1a1610; }
+    .modal { display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); align-items: center; justify-content: center; }
+    .modal-content { background: linear-gradient(135deg, #1a1610 0%, #0d0a05 100%); border: 2px solid #FFC107; border-radius: 20px; padding: 40px 30px; max-width: 400px; width: 90%; text-align: center; position: relative; }
+    .modal-content h3 { color: #FFC107; font-size: 28px; margin-bottom: 15px; }
+    .modal-price { font-size: 42px; font-weight: 700; color: #FFC107; margin: 20px 0; }
+    .close-modal { position: absolute; top: 15px; right: 20px; font-size: 30px; color: #FFC107; cursor: pointer; font-weight: 300; }
+        footer { text-align: center; padding: 40px 20px; color: #666; font-size: 14px; border-top: 1px solid #3a3000; margin-top: 60px; }
+        @media (max-width: 768px) { h1 { font-size: 32px; }.section-title { font-size: 28px; }.top-btn { position: static; margin-bottom: 30px; }.hero { padding-top: 40px; }.ticker-item { font-size: 14px; }.stat-number { font-size: 32px; }.chat-item { padding: 12px 15px; }.logo { width: 80px; height: 80px; } }
+    </style>
+</head>
+<body>
+<div style="text-align:center;><img scr=
+        <svg class="register-now " viewBox="0 0 200 200 " xmlns="http://www.w3.org/4000/svg">
+            <defs>
+                <radialGradient id="goldGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#FF9800;stop-opacity:1" />
+                </radialGradient>
+            </defs>
+            <circle cx="100" cy="100" r="95" fill="#0d0a05" stroke="url(#goldGrad)" stroke-width="10"/>
+            <path d="M70 75 Q70 65 80 65 L120 65 Q130 65 130 75 L130 105 Q130 115 120 115 L90 115 L70 135 L70 115 Q70 115 70 105 Z" fill="url(#goldGrad)"/>
+            <text x="100" y="95" font-family="Algeria" font-size="35" font-weight="700" fill="#0d0a05" text-anchor="middle"></text>
+            <text x="10" y="17" font-family="poppins" font-size="18" font-weight="700" fill="url(#goldGrad)" text-anchor="middle">WELCOME TO CHATTOPAY.SITE   </text>
+            
+        </svg>
+
+        <div class="badge">⭐ 4.99 ratings based on 12,000+ users</div>
+
+        <h1>every chat pays, turn your time into cash!</h1>
+
+        <p class="subtext">
+            start earning today. turn your phone into profits. use CHATTOPAY.SITE to turn your free time into income.
+        </p>
+        <p class="subtext">
+            withdraw instantly to mobile money.
+        </p>
+
+        <a href="http://starhela.com/c/QWRhbQ"  class="btn btn-large" onclick="showFee()">register now</a>
+    </section>
+
+    <div class="ticker-wrap">
+        <div class="ticker-item">🇺🇬 Sarah from Kampala earned 45,000 UGX on YouTube today</div>
+        <div class="ticker-item">🇰🇪 John from Nairobi made 3,200 KES chatting with foreigners</div>
+        <div class="ticker-item">🇹🇿 Aisha from Dar es Salaam earned 12,000 TZS on TikTok</div>
+        <div class="ticker-item">🇳🇬 David from Lagos made $8 posting Instagram reels</div>
+        <div class="ticker-item">🇺🇬 Kiberu Akram from Mbarara earned 28,000 UGX on WhatsApp Status</div>
+        <div class="ticker-item">🇷🇼Grace from Kigali made 5,000 RWF on Facebook videos</div>
+        <div class="ticker-item">🇺🇬 Moses from Jinja earned 60,000 UGX chatting with lonely users</div>
+        <div class="ticker-item">🇿🇲 Mary from Lusaka made 85 ZMW on TikTok today</div>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title">chat with foreigners & get paid</h2>
+        <p class="section-subtext">Real users waiting to chat. Get paid per minute for conversations.</p>
+
+        <div style="max-width: 500px; margin: 0 auto; position: relative;">
+            <div class="chat-header">
+                <span>💬</span> Chat with Foreigners
+            </div>
+            <div class="chat-list" id="chatList">
+                <!-- 100+ users will be auto-generated here -->
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start chatting now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">earnings begin with efforts - begin earning with ease</h2>
+        <p class="section-subtext">you are one decision away from success, choose to start today and transform your life with chattopay.</p>
+
+        <div class="services">
+            <div class="card">
+                <h3>📱 paid whatsapp status</h3>
+                <p>post chattopay ads on your whatsapp status. earn 500-2000 ugx per view from your contacts.</p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start posting</a>
+            </div>
+
+            <div class="card">
+                <h3>🎬 paid tiktok videos</h3>
+                <p>watch tiktok videos on chattopay. the more videos you watch, the more you earn daily.</p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start watching</a>
+            </div>
+
+            <div class="card">
+                <h3>📸 instagram reels</h3>
+                <p>create and post instagram reels for chattopay. earn per 1k views on your content.</p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start creating</a>
+            </div>
+
+            <div class="card">
+                <h3>🎡 spin & win</h3>
+                <p>spin the wheel daily on chattopay. win instant cash bonuses sent to mobile money.</p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">try your luck</a>
+            </div>
+
+            <div class="card">
+                <h3>💬 chat & earn</h3>
+                <p>chat with lonely foreigners on chattopay. get paid per message. earn daily from conversations.</p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start chatting</a>
+            </div>
+
+            <div class="card">
+                <h3>📺 youtube shorts</h3>
+                <p>watch youtube shorts and comment on them. earning 200-500 ugx per engagement task completed.    </p>
+                <a href="https://starhela.com/c/QWRhbQ" class="btn" onclick="showFee()">start watching now </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">how chattopay works</h2>
+        <p class="section-subtext">start earning in 3 simple steps after activation.</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Activate Account</h3>
+                <p class="subtext">Register and activate your account to unlock all earning features.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Complete Tasks</h3>
+                <p class="subtext">Post status, watch videos, chat with users. Pick tasks you enjoy doing daily.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Withdraw Instantly</h3>
+                <p class="subtext">Cash out to mobile money. Minimum withdrawal only 5,000 UGX.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">trusted by thousands across africa</h2>
+        <div class="stats">
+            <div>
+                <div class="stat-number">15K+</div>
+                <div class="stat-label">Active Users</div>
+            </div>
+            <div>
+                <div class="stat-number">85M+</div>
+                <div class="stat-label">UGX Paid Out</div>
+            </div>
+            <div>
+                <div class="stat-number">4.9★</div>
+                <div class="stat-label">User Rating</div>
+            </div>
+            <div>
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">frequently asked questions</h2>
+
+        <div class="faq-item">
+            <div class="faq-q">How much is the activation fee?</div>
+            <div class="faq-a">One-time activation fee is 19,500 UGX. This unlocks your account and all earning tasks. No monthly charges after activation.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How fast can I withdraw my money?</div>
+            <div class="faq-a">Withdrawals to mobile money are instant. Once you hit 5,000 UGX, cash out anytime 24/7.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Do I need a laptop or can I use my phone?</div>
+            <div class="faq-a">Your phone is enough. All tasks are designed for mobile. Android and iPhone both work perfectly.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How much can I earn per day?</div>
+            <div class="faq-a">Active users average 15,000 - 50,000 UGX daily. Top earners make 100,000+ UGX by combining all tasks.</div>
+        </div>
+
+
+    <section class="container">
+        <div class="cta-section">
+            <h2>ready to turn your phone into a cash machine?</h2>
+            <p>Join 15,000+ users already earning daily. Activate your account to start.</p>
+            
+             <a href="https://starhela.com/c/QWRhbQ"class="btn btn-dark" onclick="showFee ()">sign up here</a></div></div>
+    </section>
+    <footer>
+        © 2026 ChattoPay. Earn responsibly. Available on computers on Androids & iPhones.
+    </footer>
+
+    <script>
+        function showFee() {
+            document.getElementById('feeModal').style.display = 'flex';
+        }
+        function closeFee() {
+            document.getElementById('feeModal').style.display = 'none';
+        }
+        window.onclick = function(event) {
+            let modal = document.getElementById('feeModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Generate 100+ foreigners with real faces
+        const names = ['James','Mary','John','Patricia','Robert','Jennifer','Michael','Linda','William','Elizabeth','David','Barbara','Richard','Susan','Joseph','Jessica','Thomas','Sarah','Charles','Karen','Emma','Liam','Olivia','Noah','Ava','Ethan','Sophia','Mason','Isabella','Logan','Mia','Lucas','Charlotte','Jacob','Amelia','Jack','Harper','Henry','Evelyn','Alexander','Abigail','Owen','Emily','Sebastian','Ella','Daniel','Avery','Matthew','Sofia','Luke','Camila','Aiden','Aria','Jackson','Scarlett','Samuel','Victoria','Gabriel','Madison','Anthony','Luna','Dylan','Grace','Leo','Chloe','Jaxon','Penelope','Isaac','Layla','Grayson','Riley','Jayden','Zoey','Lincoln','Nora','Elijah','Lily','Caleb','Eleanor','Ryan','Hannah','Nathan','Lillian','Isaiah','Addison','Joshua','Aubrey','Andrew','Ellie','Hunter','Stella','Eli','Natalie','Connor','Zoe','Aaron','Leah','Adrian','Hazel','Nolan','Violet','Christian','Aurora','Jeremiah','Savannah','Easton','Audrey','Colton','Brooklyn','Wesley','Bella','Ian','Claire','Dominic','Skylar','Brayden','Lucy','Axel','Paisley','Carson','Everly','Asher','Anna','Bryson','Caroline','Jordan','Nova','Leonardo','Genesis','Brody','Emilia','Greyson','Kennedy','Elias','Samantha','Austin','Maya','Cameron','Willow','Xavier','Kinsley','Jose','Naomi','Harrison','Aaliyah','Sawyer','Elena','Levi','Sarah','Wyatt','Ariana','Adam','Allison','Brandon','Gabriella','Luca','Alice','Roman','Madelyn','Kayden','Cora','Silas','Ruby','Micah','Eva'];
+        const countries = ['🇺🇸','🇬🇧','🇨🇦','🇦🇺','🇩🇪','🇫🇷','🇪🇸','🇮🇹','🇳🇱','🇸🇪','🇳🇴','🇩🇰','🇫🇮','🇨🇭','🇧🇪','🇦🇹','🇵🇹','🇮🇪','🇳🇿','🇿🇦'];
+        const chatList = document.getElementById('chatList');
+
+        for(let i = 0; i < 100; i++) {
+            const gender = i % 2 === 0? 'men' : 'women';
+            const name = names[i % names.length];
+            const country = countries[i % countries.length];
+            const pay = (Math.floor(Math.random() * 4) + 1) * 10000;
+            const minutes = (Math.floor(Math.random() * 4) + 1) * 10;
+
+            const chatItem = document.createElement('div');
+            chatItem.className = 'chat-item' + (i === 0? ' active' : '');
+            chatItem.innerHTML = `
+                <img src="https://randomuser.me/api/portraits/${gender}/${i % 99}.jpg" class="chat-avatar" alt="${name}">
+                <div class="chat-info">
+                    <h4>${name} ${country}</h4>
+                    <p>wants to chat with you</p>
+                    <p>You will be paid <span class="chat-pay">UGX ${pay.toLocaleString()} per ${minutes} minute</span></p>
+                </div>
+            `;
+            chatList.appendChild(chatItem);
+        }
+
+        // Rotating foreigners list - changes every 3 seconds
+        let currentChat = 0;
+        const chats = document.querySelectorAll('.chat-item');
+
+        function rotateChats() {
+            chats[currentChat].classList.remove('active');
+            currentChat = (currentChat + 1) % chats.length;
+            chats[currentChat].classList.add('active');
+        }
+
+        setInterval(rotateChats, 3000);
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
